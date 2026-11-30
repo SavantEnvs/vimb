@@ -1,0 +1,6 @@
+exam
+https://example.org/a	Example A
+https://example.org/b	Example B
+:set foo=bar
+/search term
+https://example.org/a	Example A again

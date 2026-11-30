@@ -1,0 +1,2 @@
+http{s,}://*.example.{org,com}/*,file://*
+https://www.example.org/index.html

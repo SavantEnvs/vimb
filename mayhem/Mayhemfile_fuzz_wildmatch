@@ -1,0 +1,10 @@
+project: savantenvs/vimb
+target: fuzz_wildmatch
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wildmatch/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_wildmatch
+    libfuzzer: true
+    timeout: 5

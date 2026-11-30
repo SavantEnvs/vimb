@@ -1,0 +1,6 @@
+:2nmap <C-a> :autocmd<CR>|nunmap x
+shortcut-add d=https://duckduckgo.com/?x=$0
+shortcut-default d
+handler-add magnet=xdg-dummy %u
+handler-remove magnet
+au DownloadStarted * cnoremap <Up> <Down>
