@@ -1,0 +1,10 @@
+project: savantenvs/vimb
+target: fuzz_file_storage
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_file_storage/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_file_storage
+    libfuzzer: true
+    timeout: 5

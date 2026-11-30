@@ -1,0 +1,10 @@
+project: savantenvs/vimb
+target: fuzz_util_strings
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_util_strings/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_util_strings
+    libfuzzer: true
+    timeout: 5

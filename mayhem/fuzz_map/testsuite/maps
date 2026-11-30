@@ -1,0 +1,5 @@
+n+gg G
+n=<C-a> <Tab><CR>
+i+<Esc> <C-o>:<Space>
+c=<Up> <S-Tab>
+n-gg

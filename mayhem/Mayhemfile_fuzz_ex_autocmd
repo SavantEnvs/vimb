@@ -1,0 +1,10 @@
+project: savantenvs/vimb
+target: fuzz_ex_autocmd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ex_autocmd/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ex_autocmd
+    libfuzzer: true
+    timeout: 10

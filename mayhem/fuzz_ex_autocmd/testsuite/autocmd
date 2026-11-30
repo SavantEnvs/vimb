@@ -1,0 +1,5 @@
+augroup grp
+autocmd LoadCommitted *.example.org/* nmap gx G
+autocmd LoadFinished * autocmd! LoadFinished
+augroup end
+@https://www.example.org/a

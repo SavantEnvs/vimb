@@ -1,0 +1,2 @@
+{http,https}://*.vimb.org/**
+https://a.vimb.org/doc/x?y=1

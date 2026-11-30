@@ -1,0 +1,4 @@
+http://maps.example/?a=$1&b=$2&all=$0
+"param 1" 'param 2' ignored params
+x
+
